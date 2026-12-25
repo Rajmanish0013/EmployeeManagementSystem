@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon">EMS</div>
+            <div>
+                <h2>Employee Management</h2>
+                <p>Management Dashboard</p>
+            </div>
+        </div>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            System Dashboard
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <div>
+                <p class="eyebrow">OVERVIEW</p>
+                <h1>Employee Dashboard</h1>
+                <p class="subtitle">
+                    Manage your employee records in one place.
+                </p>
+            </div>
+        </section>
+
+        <!-- Add Employee Section -->
+        <section class="panel" id="addEmployeeSection">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EMPLOYEE DETAILS</p>
+                    <h2>Add New Employee</h2>
+                    <p class="section-description">
+                        Enter employee information below.
+                    </p>
+                </div>
+                <span class="section-icon">+</span>
+            </div>
+
+            <form id="employeeForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="employeeName">Employee Name</label>
+                        <input
+                            type="text"
+                            id="employeeName"
+                            placeholder="Enter employee name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="employeeEmail">Email Address</label>
+                        <input
+                            type="email"
+                            id="employeeEmail"
+                            placeholder="Enter email address"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="employeeSalary">Monthly Salary</label>
+                        <input
+                            type="number"
+                            id="employeeSalary"
+                            placeholder="Enter salary"
+                            min="0.01"
+                            step="0.01"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="primary-btn">
+                        + Add Employee
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Employee List Section -->
+        <section class="panel employee-panel">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EMPLOYEE DIRECTORY</p>
+                    <h2>Employee List</h2>
+                    <p class="section-description">
+                        View, search and manage employee records.
+                    </p>
+                </div>
+                <span class="section-icon">👥</span>
+            </div>
+
+            <!-- Search -->
+            <div class="search-wrapper">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by employee name or ID...">
+            </div>
+
+            <!-- Table -->
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Employee Name</th>
+                            <th>Email Address</th>
+                            <th>Salary</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employeeTableBody">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Employee Management System | Built with Java, MySQL and JavaScript
+        </footer>
+
+    </main>
+
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
